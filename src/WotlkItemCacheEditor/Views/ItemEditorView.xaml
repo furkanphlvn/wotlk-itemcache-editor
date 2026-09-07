@@ -1,0 +1,56 @@
+<UserControl x:Class="WotlkItemCacheEditor.Views.ItemEditorView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Border Background="{StaticResource PanelBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" Padding="16" CornerRadius="4">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Selected Record" FontSize="18" FontWeight="SemiBold" />
+                <TextBlock Text="Fixed-size editing keeps every unknown byte in place." Foreground="{StaticResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,4,0,18" />
+
+                <TextBlock Text="Original ItemID" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBlock Text="{Binding SelectedItem.OriginalItemId, Mode=OneWay}" FontSize="15" Margin="0,2,0,10" />
+
+                <TextBlock Text="ItemID" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBox Text="{Binding SelectedItem.ItemId, UpdateSourceTrigger=LostFocus, ValidatesOnDataErrors=True, ValidatesOnExceptions=True}" Margin="0,3,0,12" />
+
+                <TextBlock Text="Original name" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBlock Text="{Binding SelectedItem.OriginalName, Mode=OneWay}" TextWrapping="Wrap" Margin="0,2,0,10" />
+
+                <TextBlock Text="Item name" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBox Text="{Binding SelectedItem.Name, UpdateSourceTrigger=LostFocus, ValidatesOnDataErrors=True}" Margin="0,3,0,4" />
+                <TextBlock Foreground="{StaticResource MutedTextBrush}" Margin="0,0,0,12">
+                    <Run Text="UTF-8 bytes: " />
+                    <Run Text="{Binding SelectedItem.CurrentNameByteLength, Mode=OneWay}" />
+                    <Run Text=" / required " />
+                    <Run Text="{Binding SelectedItem.OriginalNameByteLength, Mode=OneWay}" />
+                </TextBlock>
+
+                <TextBlock Text="Original DisplayID" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBlock Text="{Binding SelectedItem.OriginalDisplayId, Mode=OneWay}" FontSize="15" Margin="0,2,0,10" />
+
+                <TextBlock Text="DisplayID" Foreground="{StaticResource MutedTextBrush}" />
+                <TextBox Text="{Binding SelectedItem.DisplayId, UpdateSourceTrigger=LostFocus, ValidatesOnExceptions=True}" Margin="0,3,0,14" />
+
+                <Button Content="Copy Appearance From Item..." Command="{Binding CopyAppearanceCommand}" Margin="0,0,0,8" />
+                <Button Content="Find Items Using This DisplayID" Command="{Binding FindSameDisplayIdCommand}" Margin="0,0,0,8" />
+                <Button Content="Restore Original Record" Command="{Binding RestoreSelectedCommand}" Margin="0,0,0,18" />
+
+                <Separator Background="{StaticResource BorderBrush}" />
+                <TextBlock Text="Physical location" FontWeight="SemiBold" Margin="0,16,0,8" />
+                <TextBlock Foreground="{StaticResource MutedTextBrush}">
+                    <Run Text="Record: " />
+                    <Run Text="{Binding SelectedItem.RecordOffset, Mode=OneWay, StringFormat=N0}" />
+                </TextBlock>
+                <TextBlock Foreground="{StaticResource MutedTextBrush}">
+                    <Run Text="Name: " />
+                    <Run Text="{Binding SelectedItem.NameOffset, Mode=OneWay, StringFormat=N0}" />
+                </TextBlock>
+                <TextBlock Foreground="{StaticResource MutedTextBrush}">
+                    <Run Text="DisplayID: " />
+                    <Run Text="{Binding SelectedItem.DisplayIdOffset, Mode=OneWay, StringFormat=N0}" />
+                </TextBlock>
+                <TextBlock Text="* Class, subclass, quality, inventory and item-level columns are evidence-backed but remain read-only until their semantics are confirmed beyond this fixture." Foreground="{StaticResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,14,0,0" />
+            </StackPanel>
+        </ScrollViewer>
+    </Border>
+</UserControl>

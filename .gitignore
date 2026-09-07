@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+artifacts/
+Backups/
+logs/
+samples/*.wdb
+*.tmp
+*.user

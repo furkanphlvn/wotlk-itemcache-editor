@@ -1,0 +1,16 @@
+{
+  "name": "Ashbringer Judgment",
+  "description": "Local cosmetic appearance preset.",
+  "slots": {
+    "Head": 45888,
+    "Shoulder": 34258,
+    "Chest": 33635,
+    "Hands": 33636,
+    "Legs": 33637,
+    "Waist": 33633,
+    "Feet": 33639,
+    "Wrist": 33634,
+    "TwoHandWeapon": 35097
+  }
+}
+

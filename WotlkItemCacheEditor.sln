@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WotlkItemCacheEditor.Core", "src\WotlkItemCacheEditor.Core\WotlkItemCacheEditor.Core.csproj", "{A5266860-3C43-45EC-98BB-5174CA8AD55A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WdbInspector", "tools\WdbInspector\WdbInspector.csproj", "{671E041E-BC43-4494-99A4-659050CE16A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WotlkItemCacheEditor.SelfTests", "tests\WotlkItemCacheEditor.SelfTests\WotlkItemCacheEditor.SelfTests.csproj", "{C6260332-9365-4639-A515-5DDFD9BF18FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WotlkItemCacheEditor", "src\WotlkItemCacheEditor\WotlkItemCacheEditor.csproj", "{51ED5B5A-F068-4CE9-872D-CFA1936055D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5266860-3C43-45EC-98BB-5174CA8AD55A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5266860-3C43-45EC-98BB-5174CA8AD55A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5266860-3C43-45EC-98BB-5174CA8AD55A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5266860-3C43-45EC-98BB-5174CA8AD55A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{671E041E-BC43-4494-99A4-659050CE16A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{671E041E-BC43-4494-99A4-659050CE16A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{671E041E-BC43-4494-99A4-659050CE16A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{671E041E-BC43-4494-99A4-659050CE16A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6260332-9365-4639-A515-5DDFD9BF18FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6260332-9365-4639-A515-5DDFD9BF18FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6260332-9365-4639-A515-5DDFD9BF18FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6260332-9365-4639-A515-5DDFD9BF18FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51ED5B5A-F068-4CE9-872D-CFA1936055D8}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{51ED5B5A-F068-4CE9-872D-CFA1936055D8}.Debug|Any CPU.Build.0 = Debug|x64
+		{51ED5B5A-F068-4CE9-872D-CFA1936055D8}.Release|Any CPU.ActiveCfg = Release|x64
+		{51ED5B5A-F068-4CE9-872D-CFA1936055D8}.Release|Any CPU.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
