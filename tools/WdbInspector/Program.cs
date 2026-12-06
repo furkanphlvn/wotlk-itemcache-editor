@@ -1,9 +1,7 @@
 using WotlkItemCacheEditor.Core.Models;
 using WotlkItemCacheEditor.Core.Services;
 
-string path = args.Length > 0
-    ? args[0]
-    : Path.Combine("samples", "itemcache.wdb");
+string path = args.Length > 0 ? args[0] : Path.Combine("samples", "itemcache.wdb");
 
 try
 {
@@ -21,9 +19,7 @@ try
     foreach (uint itemId in new uint[] { 48402, 22691, 47069 })
     {
         ItemCacheEntry? item = document.Items.FirstOrDefault(candidate => candidate.ItemId == itemId);
-        Console.WriteLine(item is null
-            ? $"{itemId}: not present"
-            : $"{item.ItemId}: {item.Name} | DisplayID {item.DisplayId} | record {item.RecordOffset} | display {item.DisplayIdOffset}");
+        Console.WriteLine(item is null ? $"{itemId}: not present" : $"{item.ItemId}: {item.Name} | DisplayID {item.DisplayId} | record {item.RecordOffset} | display {item.DisplayIdOffset}");
     }
 
     return 0;
