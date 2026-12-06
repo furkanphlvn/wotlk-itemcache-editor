@@ -14,8 +14,7 @@ public sealed class AppLogger
 
     public void Info(string message) => Write("INFO", message);
 
-    public void Error(string message, Exception? exception = null) =>
-        Write("ERROR", exception is null ? message : $"{message} | {exception.GetType().Name}: {exception.Message}");
+    public void Error(string message, Exception? exception = null) => Write("ERROR", exception is null ? message : $"{message} | {exception.GetType().Name}: {exception.Message}");
 
     private void Write(string level, string message)
     {

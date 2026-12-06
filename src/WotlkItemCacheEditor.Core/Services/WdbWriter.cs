@@ -5,9 +5,7 @@ using WotlkItemCacheEditor.Core.Models;
 
 namespace WotlkItemCacheEditor.Core.Services;
 
-public sealed class WdbWriter(
-    IBackupService backupService,
-    IFileValidationService validationService) : IWdbWriter
+public sealed class WdbWriter(IBackupService backupService, IFileValidationService validationService) : IWdbWriter
 {
     public WdbWriteResult ApplyChanges(WdbDocument document, string? destinationPath = null)
     {
@@ -52,9 +50,7 @@ public sealed class WdbWriter(
 
         string destinationDirectory = Path.GetDirectoryName(destination)!;
         Directory.CreateDirectory(destinationDirectory);
-        string temporaryPath = Path.Combine(
-            destinationDirectory,
-            $"{Path.GetFileNameWithoutExtension(destination)}.tmp");
+        string temporaryPath = Path.Combine(destinationDirectory, $"{Path.GetFileNameWithoutExtension(destination)}.tmp");
 
         try
         {
@@ -263,8 +259,7 @@ public sealed class WdbWriter(
         }
     }
 
-    private static bool PathsEqual(string first, string second) =>
-        string.Equals(Path.GetFullPath(first), Path.GetFullPath(second), StringComparison.OrdinalIgnoreCase);
+    private static bool PathsEqual(string first, string second) => string.Equals(Path.GetFullPath(first), Path.GetFullPath(second), StringComparison.OrdinalIgnoreCase);
 
     private static bool IsSharingViolation(IOException exception)
     {

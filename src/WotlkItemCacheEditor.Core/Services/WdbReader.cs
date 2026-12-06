@@ -293,6 +293,5 @@ public sealed class WdbReader : IWdbReader
         return errorCode is 32 or 33;
     }
 
-    private static string ToPrintable(string value) =>
-        string.Concat(value.Select(character => char.IsControl(character) ? '?' : character));
+    private static string ToPrintable(string value) => string.Concat(value.Select(character => char.IsControl(character) ? '?' : character));
 }

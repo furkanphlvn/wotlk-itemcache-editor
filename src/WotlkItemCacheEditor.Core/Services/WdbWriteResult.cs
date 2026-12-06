@@ -1,8 +1,4 @@
 namespace WotlkItemCacheEditor.Core.Services;
 
-public sealed record WdbWriteResult(
-    string DestinationPath,
-    string BackupPath,
-    int EditedRecordCount,
-    int ChangedByteCount);
+public sealed record WdbWriteResult(string DestinationPath, string BackupPath, int EditedRecordCount, int ChangedByteCount);
 

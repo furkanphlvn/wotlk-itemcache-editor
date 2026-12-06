@@ -549,8 +549,7 @@ public sealed class MainViewModel : ViewModelBase
         RaiseCommandStates();
     }
 
-    private bool CanSave() =>
-        Document is not null && ModifiedCount > 0 && !HasInvalidEdits && !IsBusy;
+    private bool CanSave() => Document is not null && ModifiedCount > 0 && !HasInvalidEdits && !IsBusy;
 
     private void RaiseCommandStates()
     {

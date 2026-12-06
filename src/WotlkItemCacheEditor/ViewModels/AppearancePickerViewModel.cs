@@ -71,8 +71,7 @@ public sealed class AppearancePickerViewModel : ViewModelBase
         private set => SetProperty(ref _filteredCount, value);
     }
 
-    private bool FilterItem(object candidate) =>
-        candidate is ItemCacheEntry item && _searchService.Matches(item, SearchText);
+    private bool FilterItem(object candidate) => candidate is ItemCacheEntry item && _searchService.Matches(item, SearchText);
 
     private void Refresh()
     {

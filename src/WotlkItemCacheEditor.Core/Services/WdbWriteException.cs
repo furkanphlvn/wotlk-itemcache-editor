@@ -2,14 +2,12 @@ namespace WotlkItemCacheEditor.Core.Services;
 
 public sealed class WdbWriteException : Exception
 {
-    public WdbWriteException(WdbWriteErrorKind kind, string message)
-        : base(message)
+    public WdbWriteException(WdbWriteErrorKind kind, string message): base(message)
     {
         Kind = kind;
     }
 
-    public WdbWriteException(WdbWriteErrorKind kind, string message, Exception innerException)
-        : base(message, innerException)
+    public WdbWriteException(WdbWriteErrorKind kind, string message, Exception innerException): base(message, innerException)
     {
         Kind = kind;
     }
